@@ -18,6 +18,7 @@ Fokus utama folder ini:
 | `extractorUU2024.py` | Ekstraksi pasal dari UU No. 1 Tahun 2024 sebagai perubahan kedua UU ITE | `UU_NO_1_2024.pdf` | `Pasal_UU_1_2024_Konversi.xlsx` |
 | `combine_ite_2024.py` | Menggabungkan hasil ekstraksi UU ITE lama dengan hasil ekstraksi UU 1/2024, dengan mekanisme override pasal yang berubah | `Pasal_UU_ITE_Konversi_Formatted.xlsx`, `Pasal_UU_1_2024_Konversi.xlsx` | `Pasal_UU_ITE_Merged_With_2024.xlsx` |
 | `combine_uuite_kuhp.py` | Menggabungkan dataset KUHP dan dataset UU ITE yang sudah di-merge | `Pasal_UU_KUHP_Konversi_Formatted_Final.xlsx`, `Pasal_UU_ITE_Merged_With_2024.xlsx` | `Pasal_UU_KUHP_ITE_Combined.xlsx` |
+| `requirements.txt` | Daftar dependensi Python untuk install environment | - | - |
 
 ## Penjelasan Tiap Skrip
 
@@ -135,19 +136,35 @@ Semua file Excel utama memakai urutan kolom yang konsisten:
 - `ID_Pasal`
 - `Sumber`
 
+## Setup
+
+Disarankan memakai virtual environment:
+
+```bash
+python -m venv venv
+```
+
+Aktifkan environment:
+
+```bash
+venv\Scripts\activate
+```
+
+Lalu install dependensi dari file `requirements.txt`:
+
+```bash
+pip install -r requirements.txt
+```
+
 ## Dependensi
 
 Skrip-skrip ini memakai library berikut:
 
-- `pandas`
-- `PyPDF2`
-- `openpyxl`
+- `pandas==2.3.3`
+- `PyPDF2==3.0.1`
+- `openpyxl==3.1.5`
 
-Install dengan:
-
-```bash
-pip install pandas PyPDF2 openpyxl
-```
+Dependensi tersebut sudah disimpan di file `requirements.txt`.
 
 ## Cara Menjalankan
 
