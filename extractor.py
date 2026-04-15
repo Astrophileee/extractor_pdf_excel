@@ -106,7 +106,7 @@ def extract_articles_from_pdf_final(file_path):
         print(f"Error saat membaca PDF (Penjelasan): {e}")
 
     if text_penjelasan:
-        print("🧹 Membersihkan teks Penjelasan...")
+        print("Membersihkan teks Penjelasan...")
         text_penjelasan = re.sub(r'\d+\s*/\s*\d+', '', text_penjelasan)
         text_penjelasan = re.sub(r'[\r\n]+', '\n', text_penjelasan)
 
